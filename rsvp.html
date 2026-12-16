@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>RSVP — Annie &amp; Andrew</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&amp;family=Jost:wght@400;500&amp;family=Rochester&amp;family=Charis+SIL:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+html{scroll-behavior:smooth}
+a{color:#6F55A8}a:hover{color:#7458B0}
+.track{--step:calc(var(--fh) * 300 / 440 + 14px);position:relative;width:100%;height:var(--fh)}.track > div{position:absolute;left:0;top:0;transform:translate3d(calc(var(--i) * var(--step)),0,0);animation:slide 120s linear infinite;animation-delay:calc((var(--i) - 9) * 12s);backface-visibility:hidden}
+
+@keyframes slide{from{transform:translate3d(calc(9 * var(--step)),0,0)}to{transform:translate3d(calc(-1 * var(--step)),0,0)}}
+@media(prefers-reduced-motion:reduce){.track > div{animation:none}}
+.venues{display:grid;grid-template-columns:1fr 1fr}
+@media(max-width:700px){.venues{grid-template-columns:1fr}.names{font-size:52px !important}.cd{gap:22px !important}}
+@media(max-width:900px){.wis-side,.wis-trunk{display:none}}
+.foil{background-image:radial-gradient(ellipse 60% 12% at 55% 0%,rgba(128,104,202,.6),rgba(128,104,202,0) 80%),radial-gradient(ellipse 52% 30% at 16% 97%,rgba(222,212,252,.85),rgba(222,212,252,0) 75%),radial-gradient(ellipse 62% 48% at 86% 84%,rgba(110,84,188,.55),rgba(110,84,188,0) 72%),radial-gradient(ellipse 85% 26% at 40% 60%,rgba(118,94,196,.5),rgba(118,94,196,0) 78%),radial-gradient(ellipse 95% 30% at 64% 24%,rgba(212,201,250,.95),rgba(212,201,250,0) 80%),linear-gradient(180deg,#937ED5 0%,#A08CDC 45%,#9580D6 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:url(#edge) drop-shadow(2px 3px 2px rgba(48,28,92,.35)) drop-shadow(4px 8px 10px rgba(48,28,92,.22))}.foil-sheet{}
+.topnav a{display:flex;align-items:center;justify-content:center;align-self:stretch;box-sizing:border-box;padding:0 clamp(18px, 2.2vw, 44px)}
+@media(max-width:600px){.topnav{gap:0 !important;justify-content:space-evenly !important;padding:0 8px !important;height:57px !important}.topnav a{letter-spacing:.16em !important;font-size:11px !important;padding:0 10px !important}#top{height:clamp(441px, calc(100vh - 57px), 1500px) !important;--fh:clamp(360px, calc(100vh - 77px), 1480px) !important;--mh:min(clamp(360px, calc(100vh - 77px), 1480px), 112vw) !important}#top .track > div{height:clamp(360px, calc(100vh - 77px), 1480px) !important}}
+.textbox{width:min(1160px, calc(100% - 2 * clamp(12px, 11vw, 190px)))}@media(max-width:900px){.textbox{width:calc(100% - 24px)}}
+@media(max-width:600px){.wis-drape{display:none}}/*drapes*/@media(min-width:810px){.wd0{display:none}}@media(min-width:810px){.wd1{display:none}}@media(min-width:810px){.wd2{display:none}}@media(min-width:790px){.wd3{display:none}}@media(min-width:970px){.wd4{display:none}}@media(min-width:1110px){.wd5{display:none}}@media(min-width:1370px){.wd6{display:none}}@media(min-width:990px){.wd7{display:none}}@media(min-width:1810px){.wd8{display:none}}@media(min-width:1310px){.wd9{display:none}}@media(min-width:1020px){.wd10{display:none}}@media(min-width:2370px){.wd11{display:none}}@media(min-width:1360px){.wd12{display:none}}@media(min-width:2620px){.wd13{display:none}}@media(min-width:1350px){.wd14{display:none}}@media(min-width:3800px){.wd15{display:none}}@media(min-width:1850px){.wd16{display:none}}@media(min-width:2540px){.wd17{display:none}}@media(min-width:890px){.wd18{display:none}}@media(max-width:809px){.wd18{display:none}}@media(min-width:990px){.wd19{display:none}}@media(max-width:809px){.wd19{display:none}}@media(min-width:1070px){.wd20{display:none}}@media(max-width:789px){.wd20{display:none}}@media(min-width:1500px){.wd21{display:none}}@media(max-width:969px){.wd21{display:none}}@media(min-width:1900px){.wd22{display:none}}@media(max-width:1109px){.wd22{display:none}}@media(min-width:2130px){.wd23{display:none}}@media(max-width:1369px){.wd23{display:none}}@media(min-width:3300px){.wd24{display:none}}@media(max-width:989px){.wd24{display:none}}@media(min-width:2360px){.wd25{display:none}}@media(max-width:1809px){.wd25{display:none}}@media(min-width:2540px){.wd26{display:none}}@media(max-width:1309px){.wd26{display:none}}@media(min-width:2730px){.wd27{display:none}}@media(max-width:1019px){.wd27{display:none}}@media(min-width:3620px){.wd28{display:none}}@media(max-width:2369px){.wd28{display:none}}@media(max-width:1359px){.wd29{display:none}}@media(max-width:1349px){.wd30{display:none}}@media(max-width:1849px){.wd31{display:none}}@media(max-width:2539px){.wd32{display:none}}/*end*/
+
+[id]{scroll-margin-top:calc(var(--navh, 64px) + 12px)}
+.topnav{transition:height .3s ease}
+.topnav.stuck{height:46px !important}
+.topnav .brand{text-decoration:none;color:inherit;position:absolute;left:clamp(16px,3vw,48px);top:50%;transform:translateY(-50%);font-family:'Rochester',cursive;font-size:clamp(20px,1.7vw,30px);letter-spacing:0 !important;text-transform:none !important;opacity:0;pointer-events:none;transition:opacity .3s ease;padding:0 !important;align-self:auto !important}
+.topnav.stuck .brand{opacity:1;pointer-events:auto}
+.menubtn,.menupanel{display:none}
+@media(max-width:600px){
+ .topnav{justify-content:center !important;background:#F8F1E2 !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important}
+ .topnav.stuck{height:48px !important}
+ .topnav > a:not(.brand){display:none !important}
+ .topnav .brand{display:block !important;left:18px;font-size:26px !important}
+ .menubtn{display:flex;align-items:center;gap:10px;align-self:stretch;padding:0 28px;background:none;border:0;color:inherit;font:inherit;font-size:12px;letter-spacing:.24em;text-transform:uppercase;cursor:pointer}
+ .menubtn i{display:block;width:16px;height:1px;background:currentColor;box-shadow:0 -5px 0 currentColor,0 5px 0 currentColor}
+ .menupanel{position:absolute;top:100%;left:0;right:0;flex-direction:column;background:#F8F1E2;padding:5px 0 7px;border-bottom:1px solid #D4BF93;box-shadow:0 8px 18px rgba(80,60,140,.12)}
+ .topnav.open .menupanel{display:flex}
+ .topnav .menupanel a{display:block !important;text-align:center;padding:12px 0 !important;font-size:14px !important;line-height:1;letter-spacing:.24em !important;text-transform:uppercase;text-decoration:none;color:inherit}
+ .topnav .menupanel a + a{border-top:1px solid rgba(212,191,147,.45);margin:0 22%}
+}
+
+.rsvp-form{max-width:520px;margin:0 auto;text-align:left;display:flex;flex-direction:column;gap:18px}
+.rsvp-form .rf-field{display:flex;flex-direction:column;gap:6px;border:0;margin:0;padding:0;min-width:0}
+.rsvp-form label,.rsvp-form legend{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#7458B0;padding:0;margin:0 0 6px}
+.rsvp-form input,.rsvp-form select,.rsvp-form textarea{font:inherit;font-size:16px;color:#4E3A82;background:rgba(252,248,238,.85);border:1px solid #D9C9F0;border-radius:6px;padding:12px 14px;min-height:46px;box-sizing:border-box;width:100%}
+.rsvp-form textarea{resize:vertical}
+.rsvp-form input:focus,.rsvp-form select:focus,.rsvp-form textarea:focus{outline:2px solid #B9A2E6;outline-offset:1px}
+.rsvp-form .rf-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.rsvp-form .rf-choice{font:inherit;font-size:14px;letter-spacing:.06em;padding:12px 10px;min-height:48px;border-radius:40px;border:1px solid #B9A2E6;background:transparent;color:#6F55A8;cursor:pointer}
+.rsvp-form .rf-choice[aria-pressed="true"]{background:#6F55A8;border-color:#6F55A8;color:#FCF8EE}
+.rsvp-form .rf-more{display:flex;flex-direction:column;gap:18px}
+.rsvp-form .rf-more{transition:opacity .2s ease}.rsvp-form.declined .rf-more{opacity:.4;pointer-events:none;user-select:none}
+.rsvp-form .rf-error{margin:0;color:#A0405E;font-size:14px}
+.rsvp-form .rf-send{align-self:center;font:inherit;font-size:13px;letter-spacing:.2em;text-transform:uppercase;padding:16px 64px;min-height:48px;border:0;border-radius:40px;background:#6F55A8;color:#FCF8EE;cursor:pointer}
+.rf-note{margin:0;text-align:center;font-size:13px;line-height:1.7;color:#6A5498}
+.rsvp-form .rf-hp{display:none}.rsvp-form .rf-label{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#7458B0;margin:0 0 6px}.rsvp-form .rf-multi{position:relative}.rsvp-form .rf-multi summary{list-style:none;cursor:pointer;font-size:16px;color:#4E3A82;background:rgba(252,248,238,.85);border:1px solid #D9C9F0;border-radius:6px;padding:12px 40px 12px 14px;min-height:46px;box-sizing:border-box;display:flex;align-items:center;position:relative}.rsvp-form .rf-multi summary::-webkit-details-marker{display:none}.rsvp-form .rf-multi summary::after{content:"";position:absolute;right:16px;top:50%;width:7px;height:7px;border-right:1.5px solid #6F55A8;border-bottom:1.5px solid #6F55A8;transform:translateY(-70%) rotate(45deg)}.rsvp-form .rf-multi[open] summary::after{transform:translateY(-20%) rotate(225deg)}.rsvp-form .rf-multi summary:focus-visible{outline:2px solid #B9A2E6;outline-offset:1px}.rsvp-form .rf-multi.empty .rf-multi-val{color:#9A8BB8}.rsvp-form .rf-multi-list{position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:20;background:#FCF8EE;border:1px solid #D9C9F0;border-radius:6px;box-shadow:0 8px 24px rgba(78,58,130,.14);padding:6px 0;max-height:280px;overflow:auto}.rsvp-form .rf-opt{display:flex;align-items:center;gap:12px;margin:0;padding:10px 16px;font-size:16px;letter-spacing:0;text-transform:none;color:#4E3A82;cursor:pointer}.rsvp-form .rf-opt:hover{background:rgba(185,162,230,.16)}.rsvp-form .rf-opt input{width:18px;height:18px;min-height:0;padding:0;margin:0;flex:none;accent-color:#6F55A8}.rsvp-form[hidden]{display:none}
+.rsvp-form.sending .rf-send{opacity:.6;pointer-events:none}
+.rf-thanks{max-width:520px;margin:0 auto;text-align:center;font-size:15px;line-height:1.9;color:#6A5498}
+.rf-thanks p{margin:0}
+.rf-thanks .rf-thanks-title{font-family:'Rochester',cursive;font-size:44px;line-height:1.3;color:#6F55A8}
+.rf-note a{color:#6F55A8;text-decoration:none;border-bottom:1px solid #CDB9EC}
+@media(max-width:600px){.rsvp-form .rf-choices{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<div style="--navh:clamp(59px, 4.35vw, 92px);position:relative;overflow-x:clip;width:100%;background:#F8F1E2;color:#6F55A8;font-family:'Jost',Verdana,sans-serif">
+
+
+
+
+
+<nav class="topnav stuck" style="display:flex;justify-content:center;flex-wrap:nowrap;gap:12px max(0px, calc(clamp(56px, 9vw, 160px) - 2 * clamp(18px, 2.2vw, 44px)));box-sizing:border-box;height:var(--navh);align-items:center;padding:0 20px;border-bottom:1px solid #D4BF93;position:sticky;top:0;z-index:50;background:rgba(248,241,226,0.94);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)">
+<a class="brand" href="index.html" aria-label="Home">A &amp; A</a>
+<a href="index.html" style="text-decoration:none;font-size:clamp(12px, 0.95vw, 20px);letter-spacing:.24em;text-transform:uppercase;color:inherit">Home</a>
+<a href="our-story.html" style="text-decoration:none;font-size:clamp(12px, 0.95vw, 20px);letter-spacing:.24em;text-transform:uppercase;color:inherit">Our Story</a>
+<a href="details.html" style="text-decoration:none;font-size:clamp(12px, 0.95vw, 20px);letter-spacing:.24em;text-transform:uppercase;color:inherit">Details</a>
+<a href="rsvp.html" style="text-decoration:none;font-size:clamp(12px, 0.95vw, 20px);letter-spacing:.24em;text-transform:uppercase;color:inherit">RSVP</a>
+<button class="menubtn" type="button" aria-expanded="false"><i></i>Menu</button>
+<div class="menupanel"><a href="index.html">Home</a><a href="our-story.html">Our Story</a><a href="details.html">Details</a><a href="rsvp.html">RSVP</a></div>
+</nav>
+
+<main style="position: relative;min-height:101.5vw"><img class="wis-painting" src="images/15ccffae4f9b16902c5a75f9d68079f2.jpg" alt="" aria-hidden="true" style="position: absolute; z-index: 5; left: 0; top: 0; width: 100%; height: auto; mix-blend-mode: multiply; pointer-events: none">
+<img class="wis-drape" src="images/960a4de1741fdce800eea76f7291cdb6.jpg" alt="" aria-hidden="true" style="position: absolute; z-index: 5; left: -3.388%; top: min(44.787vw, 467.6px); width: 19.698%; height: auto; transform: rotate(-1.7deg) scaleX(1.00); transform-origin: 50% 0; mix-blend-mode: multiply; pointer-events: none">
+<img class="wis-drape" src="images/f61dcf8ca07502c2c4c4cbff00131209.jpg" alt="" aria-hidden="true" style="position: absolute; z-index: 5; left: -0.229%; top: min(78.929vw, 824.1px); width: 8.930%; height: auto; transform: rotate(6.7deg) scaleX(-0.87); transform-origin: 50% 0; mix-blend-mode: multiply; pointer-events: none">
+<img class="wis-drape" src="images/f61dcf8ca07502c2c4c4cbff00131209.jpg" alt="" aria-hidden="true" style="position: absolute; z-index: 5; right: -1.309%; top: min(53.184vw, 555.3px); width: 9.554%; height: auto; transform: rotate(7.6deg) scaleX(0.84); transform-origin: 50% 0; mix-blend-mode: multiply; pointer-events: none">
+<img class="wis-drape" src="images/d2d28307ec0a44abcdc444a24155658e.jpg" alt="" aria-hidden="true" style="position: absolute; z-index: 5; left: -1.382%; top: min(44.787vw, 467.6px); width: 8.652%; height: auto; transform: rotate(-5.7deg) scaleX(0.88); transform-origin: 50% 0; mix-blend-mode: multiply; pointer-events: none">
+<div aria-hidden="true" style="width: 100%; aspect-ratio: 1440 / 230; margin-top: 0; margin-bottom: -7vw"></div>
+
+<div class="textbox" style="position:relative;z-index:7;box-sizing:border-box;margin:0 auto 64px;background:rgba(248,241,226,0.55);-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);border:1px solid rgba(205,185,236,0.7);border-radius:8px;box-shadow:0 10px 40px rgba(80,55,140,0.10)"><section style="text-align:center;padding:64px 24px 24px;position:relative;z-index:7">
+
+<h1 style="margin:0 0 8px;font-family:'Rochester',cursive;font-weight:400;font-size:84px;line-height:1.15;color:#6F55A8">RSVP</h1>
+
+</section>
+<section id="rsvp" style="padding:16px 28px 24px;position:relative;z-index:7;text-align:center">
+<p style="margin:0 auto 32px;max-width:520px;font-size:15px;line-height:1.9;color:#6A5498">Kindly reply by <span data-info="rsvpBy">[RSVP Date]</span>. We can&#39;t wait to celebrate with you.</p>
+<form class="rsvp-form" novalidate>
+<input type="hidden" name="access_key" value="d5d6bed0-693a-49b9-b3bc-2e759828518d">
+<input type="checkbox" name="botcheck" class="rf-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="rf-field"><label for="rf-names">Party name</label><input id="rf-names" name="names" type="text" autocomplete="off" placeholder="e.g. The John and Jane Doe Family"></div>
+<fieldset class="rf-field rf-attend"><legend>Will you attend?</legend><div class="rf-choices"><button type="button" class="rf-choice" data-attend="yes" aria-pressed="false">Joyfully accept</button><button type="button" class="rf-choice" data-attend="no" aria-pressed="false">Regretfully decline</button></div></fieldset>
+<div class="rf-more">
+<div class="rf-field"><label for="rf-guests">Number of guests</label><select id="rf-guests" name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
+<div class="rf-field"><span class="rf-label" id="rf-diet-l">Dietary needs or allergies</span><details class="rf-multi"><summary aria-labelledby="rf-diet-l"><span class="rf-multi-val">None</span></summary><div class="rf-multi-list"><label class="rf-opt"><input type="checkbox" name="diet" value="Vegetarian"><span>Vegetarian</span></label><label class="rf-opt"><input type="checkbox" name="diet" value="Vegan"><span>Vegan</span></label><label class="rf-opt"><input type="checkbox" name="diet" value="Pescatarian"><span>Pescatarian</span></label><label class="rf-opt"><input type="checkbox" name="diet" value="Gluten-free"><span>Gluten-free</span></label><label class="rf-opt"><input type="checkbox" name="diet" value="Dairy-free"><span>Dairy-free</span></label><label class="rf-opt"><input type="checkbox" name="diet" value="Nut allergy"><span>Nut allergy</span></label><label class="rf-opt"><input type="checkbox" name="diet" value="Shellfish allergy"><span>Shellfish allergy</span></label><label class="rf-opt"><input type="checkbox" name="diet" value="Other"><span>Other</span></label></div></details><input class="rf-other" name="diet_other" type="text" placeholder="Notes" aria-label="Dietary notes"></div>
+<div class="rf-field"><label for="rf-song">A song that will get you dancing</label><input id="rf-song" name="song" type="text" placeholder="Optional"></div>
+</div>
+<div class="rf-field"><label for="rf-msg">A message for the couple</label><textarea id="rf-msg" name="message" rows="3" placeholder="Optional"></textarea></div>
+<p class="rf-error" role="alert" hidden>Please add your party name and let us know if you can attend.</p>
+<button type="submit" class="rf-send">Send RSVP</button>
+</form>
+<div class="rf-thanks" role="status" hidden><p class="rf-thanks-title">Thank you!</p><p>Your RSVP is on its way to us. We can&#39;t wait to celebrate with you.</p></div>
+</section>
+<figure style="margin:0 auto 56px;padding:0 28px;max-width:1040px;position:relative;z-index:7">
+<img src="images/b67ac16b51c30a78bc35f27b0dc1963f.jpg" alt="Annie and Andrew on the path outside the red stone building" style="display:block;width:100%;aspect-ratio:50 / 27;object-fit:cover;object-position:50% 21%;border-radius:6px">
+<p class="rf-note" style="margin-top:16px">Trouble sending? Write to us at <a class="rsvp-email" href="mailto:aawedding777@gmail.com">aawedding777@gmail.com</a> or text/call us at <a class="rsvp-phone" href="tel:">[Phone Number]</a>.</p>
+</figure>
+<footer style="text-align:center;padding:36px 20px 44px;border-top:1px solid #D4BF93;position:relative;z-index:7"><div style="display:inline-block;box-sizing:border-box;padding:18px 40px 20px;">
+<span style="font-family:'Rochester',cursive;font-size:28px">A &amp; A</span>
+<p style="margin:6px 0 0;font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#7458B0"><span data-info="dateText">[Wedding Date]</span></p>
+</div></footer></div>
+</main>
+</div>
+<script>
+(function () {
+
+  const nav = document.querySelector('.topnav'), hero = document.getElementById('top');
+  if (!nav) return;
+  // the bar thins out and shows A & A once the photos have scrolled away
+  if (hero) {
+    this._io = new IntersectionObserver(([e]) => nav.classList.toggle('stuck', !e.isIntersecting && e.boundingClientRect.top < 0));
+    this._io.observe(hero);
+  }
+  const btn = nav.querySelector('.menubtn');
+  this._click = (ev) => {
+    if (ev.target.closest('.menubtn')) { const o = nav.classList.toggle('open'); btn && btn.setAttribute('aria-expanded', o); }
+    else if (ev.target.closest('.menupanel a')) { nav.classList.remove('open'); btn && btn.setAttribute('aria-expanded', false); }
+  };
+  nav.addEventListener('click', this._click);
+  this._nav = nav;
+
+  // RSVP form: turns the answers into a ready-to-send email
+  const rf = document.querySelector('.rsvp-form');
+  if (rf) {
+    let attend = '';
+    const em = document.querySelector('.rsvp-email');
+    if (em) em.href = 'mailto:' + em.textContent.trim();   // the fallback link follows whatever address is typed there
+    const err = rf.querySelector('.rf-error');
+    this._rfClick = (ev) => {
+      const b = ev.target.closest('.rf-choice'); if (!b) return;
+      attend = b.dataset.attend;
+      rf.querySelectorAll('.rf-choice').forEach(x => x.setAttribute('aria-pressed', x === b));
+      rf.classList.toggle('declined', attend === 'no');
+      const more = rf.querySelector('.rf-more');
+      if (more) {
+        more.querySelectorAll('input,select,textarea,summary').forEach(x => { if (x.tagName === 'SUMMARY') x.tabIndex = attend === 'no' ? -1 : 0; else x.disabled = attend === 'no'; });
+        const d = more.querySelector('details'); if (d && attend === 'no') d.open = false;
+        more.setAttribute('aria-disabled', attend === 'no');
+      }
+    };
+    this._rfSubmit = (ev) => {
+      ev.preventDefault();
+      const v = (n) => (rf.elements[n] && rf.elements[n].value || '').trim();
+      const diet = this._dietList(true);
+      const names = v('names');
+      if (!names || !attend) { err.hidden = false; return; }
+      err.hidden = true;
+      const yes = attend === 'yes';
+      const lines = ['Party: ' + names, 'Attending: ' + (yes ? 'Joyfully accepts' : 'Regretfully declines')];
+      if (yes) {
+        lines.push('Number of guests: ' + v('guests'));
+        if (diet) lines.push('Dietary needs: ' + diet);
+        if (v('song')) lines.push('Song request: ' + v('song'));
+      }
+      if (v('message')) lines.push('', 'Message: ' + v('message'));
+      const to = (document.querySelector('.rsvp-email') || {}).textContent || '';
+      const subject = 'RSVP - ' + names + ' - ' + (yes ? 'Attending' : 'Not attending');
+      const openEmail = () => {
+        const href = 'mailto:' + encodeURIComponent(to.trim()).replace(/%40/g, '@') + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\r\n'));
+        try { window.top.location.href = href; } catch (e) { window.location.href = href; }
+      };
+      const key = (rf.elements['access_key'] || {}).value || '';
+      if (!key || key.indexOf('YOUR_') === 0) { openEmail(); return; }   // no Web3Forms key yet: use the email app
+      if (rf.elements['botcheck'] && rf.elements['botcheck'].checked) return;
+      // send through Web3Forms; each field becomes its own line in the email and its own column in the export
+      const data = { access_key: key, subject: subject, from_name: 'Wedding RSVP', Party: names, Attending: yes ? 'Yes' : 'No' };
+      if (yes) { data.Guests = v('guests'); data.Dietary = diet; data.Song = v('song'); }
+      data.Message = v('message');
+      rf.classList.add('sending');
+      fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) })
+        .then(r => r.json())
+        .then(j => {
+          if (!j.success) throw new Error(j.message || 'failed');
+          rf.hidden = true;
+          const t = rf.parentNode.querySelector('.rf-thanks'); if (t) t.hidden = false;
+        })
+        .catch(() => { rf.classList.remove('sending'); openEmail(); });   // if sending fails, fall back to the email app
+    };
+    // dietary dropdown: tick any number of options; the Notes box below is always there
+    const multi = rf.querySelector('.rf-multi'), other = rf.querySelector('.rf-other');
+    this._dietList = (withNotes) => {
+      const picks = Array.from(rf.querySelectorAll('input[name=diet]:checked')).map(c => c.value).join(', ');
+      const notes = withNotes && other ? other.value.trim() : '';
+      return notes ? (picks ? picks + '; ' : '') + 'Notes: ' + notes : picks;
+    };
+    this._rfChange = (ev) => {
+      if (!multi || ev.target.name !== 'diet') return;
+      const txt = this._dietList(false);
+      multi.querySelector('.rf-multi-val').textContent = txt || 'None';
+      multi.classList.toggle('empty', !txt);
+    };
+    this._docClick = (ev) => { if (multi && multi.open && !multi.contains(ev.target)) multi.open = false; };
+    if (multi) multi.classList.add('empty');
+    rf.addEventListener('change', this._rfChange);
+    document.addEventListener('click', this._docClick);
+    rf.addEventListener('click', this._rfClick);
+    rf.addEventListener('submit', this._rfSubmit);
+    this._rf = rf;
+  }
+}).call({ props: {} });
+</script>
+<script src="wedding-info.js"></script>
+<script src="fill.js"></script>
+</body>
+</html>
